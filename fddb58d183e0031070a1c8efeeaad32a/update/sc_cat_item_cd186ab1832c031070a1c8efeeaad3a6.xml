@@ -59,7 +59,7 @@
         <sc_ic_item_staging/>
         <sc_ic_version/>
         <sc_template/>
-        <short_description/>
+        <short_description>Schedule routine inspections or proactive servicing for equipment.</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
         <start_closed>false</start_closed>
         <state/>
@@ -67,21 +67,21 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-04-30 08:27:45</sys_created_on>
         <sys_id>cd186ab1832c031070a1c8efeeaad3a6</sys_id>
-        <sys_mod_count>15</sys_mod_count>
+        <sys_mod_count>29</sys_mod_count>
         <sys_name>Schedule Preventive Maintenance</sys_name>
         <sys_package display_value="Facilities Maintenance and Service Request System" source="x_1954179_facili_0">fddb58d183e0031070a1c8efeeaad32a</sys_package>
         <sys_policy/>
         <sys_scope display_value="Facilities Maintenance and Service Request System">fddb58d183e0031070a1c8efeeaad32a</sys_scope>
         <sys_update_name>sc_cat_item_cd186ab1832c031070a1c8efeeaad3a6</sys_update_name>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-04-30 08:34:07</sys_updated_on>
+        <sys_updated_on>2026-04-30 12:25:23</sys_updated_on>
         <taxonomy_topic/>
         <template/>
         <template_manager_roles/>
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>15</version>
+        <version>29</version>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>
