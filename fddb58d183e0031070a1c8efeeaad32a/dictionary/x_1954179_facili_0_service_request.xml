@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="a80d589583e0031070a1c8efeeaad31e" extends="task" label=" Service Request" max_length="40" name="x_1954179_facili_0_service_request" type="collection">
+        <element label="Category" max_length="32" name="category" reference="x_1954179_facili_0_maintenance_category" type="reference"/>
+        <element label="Attachment Required" max_length="40" name="attachment_required" type="boolean"/>
+        <element label="Work Order" max_length="32" name="work_order" reference="x_1954179_facili_0_technician_assignment" type="reference"/>
+        <element label="Resolution Notes" max_length="300" name="resolution_notes" type="string"/>
+        <element label="Requestor" max_length="32" name="requestor" reference="sys_user" reference_qual="roles=x_1954179_facili_0.requestor" reference_qual_condition="roles=x_1954179_facili_0.requestor" type="reference"/>
+        <element label="Location" max_length="32" name="locatio0" reference="x_1954179_facili_0_facility_location" type="reference"/>
+    </element>
+</database>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="397d5cd583e0031070a1c8efeeaad360" label="Maintenance Category" max_length="40" name="x_1954179_facili_0_maintenance_category" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Category Code" max_length="40" name="number" type="string"/>
+        <element label="Response Time" max_length="40" name="response_time" type="decimal"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element choice="3" default="medium" label="Priority" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="4 - Low" sequence="3" value="low"/>
+                <element inactive_on_update="false" label="2 - High" sequence="1" value="high"/>
+                <element inactive_on_update="false" label="3 - Medium" sequence="2" value="medium"/>
+                <element inactive_on_update="false" label="1 - Critical" sequence="0" value="critical"/>
+            </choice>
+        </element>
+        <element label="Name" max_length="100" name="name" type="string"/>
+        <element label="Description" max_length="300" name="description" type="string"/>
+    </element>
+</database>

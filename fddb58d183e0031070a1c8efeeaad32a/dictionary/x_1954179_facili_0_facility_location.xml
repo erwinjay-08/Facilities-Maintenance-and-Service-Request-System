@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3b3d90d583e0031070a1c8efeeaad3dc" extends="cmdb_ci" label="Facility Location" max_length="40" name="x_1954179_facili_0_facility_location" type="collection">
+        <element label="Location Manager" max_length="32" name="location_manager" reference="sys_user" reference_qual="roles=x_1954179_facili_0.manager" reference_qual_condition="roles=x_1954179_facili_0.manager" type="reference"/>
+        <element label="Completed Date" max_length="40" name="completed_date" type="glide_date_time"/>
+        <element label="Parent Request" max_length="32" name="parent_request" reference="x_1954179_facili_0_service_request" type="reference"/>
+        <element label="Active" max_length="255" name="active" type="boolean"/>
+        <element label="Work Notes" max_length="300" name="work_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Scheduled Date" max_length="40" name="scheduled_date" type="glide_date_time"/>
+        <element label="Resolution Notes" max_length="300" name="resolution_notes" type="string"/>
+        <element choice="3" default="medium" label="Priority" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="4 - Low" sequence="3" value="low"/>
+                <element inactive_on_update="false" label="1 - Critical" sequence="0" value="critical"/>
+                <element inactive_on_update="false" label="2 - High" sequence="1" value="high"/>
+                <element inactive_on_update="false" label="3 - Medium" sequence="2" value="medium"/>
+            </choice>
+        </element>
+        <element label="Time Worked" max_length="38" name="time_worked" type="decimal"/>
+        <element label="Floor" max_length="40" name="floor" type="integer"/>
+        <element label="Campus" max_length="100" name="campus" type="string"/>
+        <element label="Room Number" max_length="40" name="room_number" type="string"/>
+    </element>
+</database>

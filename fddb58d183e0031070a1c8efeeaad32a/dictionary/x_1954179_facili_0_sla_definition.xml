@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="435e5c5983e0031070a1c8efeeaad34c" extends="sla" label="SLA Definition" max_length="40" name="x_1954179_facili_0_sla_definition" type="collection">
+        <element label="Resolution Time" max_length="40" name="resolution_time" type="decimal"/>
+        <element label="Category" max_length="32" name="category" reference="x_1954179_facili_0_maintenance_category" type="reference"/>
+        <element choice="3" default="medium" label="Priority" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="2 - High" sequence="1" value="high"/>
+                <element inactive_on_update="false" label="1 - Critical" sequence="0" value="critical"/>
+                <element inactive_on_update="false" label="3 - Medium" sequence="2" value="medium"/>
+                <element inactive_on_update="false" label="4 - Low" sequence="3" value="low"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="category"/>
+        </index>
+    </element>
+</database>

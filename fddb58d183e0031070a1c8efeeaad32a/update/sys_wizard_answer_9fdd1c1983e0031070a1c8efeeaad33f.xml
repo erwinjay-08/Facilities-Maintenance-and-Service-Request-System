@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>New Technician Assignment</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Technician Assignment</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">01ac4c51795232108bb291bde809c938</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-28 09:06:33</sys_created_on>
+        <sys_id>9fdd1c1983e0031070a1c8efeeaad33f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Technician Assignment</sys_name>
+        <sys_package display_value="Facilities Maintenance and Service Request System" source="x_1954179_facili_0">fddb58d183e0031070a1c8efeeaad32a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Facilities Maintenance and Service Request System">fddb58d183e0031070a1c8efeeaad32a</sys_scope>
+        <sys_update_name>sys_wizard_answer_9fdd1c1983e0031070a1c8efeeaad33f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-28 09:06:33</sys_updated_on>
+        <table/>
+        <target_url>x_1954179_facili_0_technician_assignment.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>
